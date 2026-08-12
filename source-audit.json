@@ -1,0 +1,214 @@
+{
+  "audit_version": 2,
+  "audited_on": "2026-07-10",
+  "source_archive": "qafala-hijaz-ui (1).zip",
+  "source_root": "qafala-hijaz-ui/",
+  "source_type": "Static HTML/CSS/JavaScript UI prototype",
+  "figma_binary_present": false,
+  "method": {
+    "entry_discovery": "Every non-directory ZIP entry was enumerated.",
+    "content_read": "Every entry was decoded and read in full as UTF-8 text.",
+    "integrity": "Line count, uncompressed byte count and SHA-256 were recorded for each file."
+  },
+  "totals": {
+    "files": 13,
+    "lines": 3937,
+    "bytes": 149260
+  },
+  "files": [
+    {
+      "file": "assets/css/base.css",
+      "bytes": 2138,
+      "lines": 95,
+      "sha256": "3a90f23af7dd37efd6a5e1bfadea3d1cc4723dc76218767fbdf1c679f3acb1a6"
+    },
+    {
+      "file": "assets/css/components.css",
+      "bytes": 36339,
+      "lines": 1637,
+      "sha256": "ab027a4fdf0fc8ff14228ba72679be28772cc5474a4afac22a0905015dd6a013"
+    },
+    {
+      "file": "assets/css/pages.css",
+      "bytes": 6670,
+      "lines": 301,
+      "sha256": "850465d7a3609d07707e78b7674e83dfdbc3cff37842869209719391546d8ca3"
+    },
+    {
+      "file": "assets/css/tokens.css",
+      "bytes": 1708,
+      "lines": 69,
+      "sha256": "dd372bc3752f53c27ee4a0dbb3011eade37e2706717dc2f86f3507e802353c1e"
+    },
+    {
+      "file": "assets/js/main.js",
+      "bytes": 3883,
+      "lines": 105,
+      "sha256": "d60b844a19dc8edcf46b3de283c3fa2d9f9c45566f853208ef2dbe20dac3d4cc"
+    },
+    {
+      "file": "DESIGN-SYSTEM.md",
+      "bytes": 7674,
+      "lines": 229,
+      "sha256": "3e9292bc3d827e0517c7c3c061af1419107ece103a84244c065eee1072a45f0b"
+    },
+    {
+      "file": "index.html",
+      "bytes": 39359,
+      "lines": 578,
+      "sha256": "7361ee5d5cfb19bab8cfcaecf10ccdbcb34825b2dca6da175564bac93bb50198"
+    },
+    {
+      "file": "package-detail.html",
+      "bytes": 21408,
+      "lines": 310,
+      "sha256": "4c60d2c5ef1beec080314cdfe8a85c4a3d7bb4a414d06f44f2a46ef1075bb690"
+    },
+    {
+      "file": "packages.html",
+      "bytes": 20123,
+      "lines": 345,
+      "sha256": "4e1c49934a82546f3a9f270a972c285b15cc498efd5167b418c0de3aa075b6a7"
+    },
+    {
+      "file": "partials/alert-bar.html",
+      "bytes": 689,
+      "lines": 14,
+      "sha256": "dcb33e39ed033bba4c8fdaeb89146abdce68668ac5b269d75f405d1bca47c080"
+    },
+    {
+      "file": "partials/footer.html",
+      "bytes": 2214,
+      "lines": 57,
+      "sha256": "f97fbe79183b5de334ee8c8e1dcd5bff8763d4b921563ad8e225ed06aea9de5e"
+    },
+    {
+      "file": "partials/header.html",
+      "bytes": 2392,
+      "lines": 52,
+      "sha256": "704a9d206105c762f5128c3b3398a14d3553c214aefb9c37f1f75fc4582589ea"
+    },
+    {
+      "file": "README.md",
+      "bytes": 4663,
+      "lines": 145,
+      "sha256": "d377a90988ed0feefc8abf6d4040dcee560b92610c0566448560acbd3be88c5c"
+    }
+  ],
+  "screens": [
+    {
+      "source": "index.html",
+      "wordpress_target": "front-page.php",
+      "key_patterns": [
+        "alert bar",
+        "responsive header",
+        "hero",
+        "package finder",
+        "trust strip",
+        "package cards",
+        "services",
+        "process",
+        "planner",
+        "testimonials",
+        "FAQs",
+        "lead CTA",
+        "footer"
+      ]
+    },
+    {
+      "source": "packages.html",
+      "wordpress_target": "archive-qafala_package.php and package landing templates",
+      "key_patterns": [
+        "archive hero",
+        "filter sidebar",
+        "mobile filter drawer",
+        "active filter pills",
+        "sort control",
+        "package grid",
+        "compare tray"
+      ]
+    },
+    {
+      "source": "package-detail.html",
+      "wordpress_target": "single-qafala_package.php",
+      "key_patterns": [
+        "breadcrumb",
+        "package facts",
+        "flight notice",
+        "sticky inquiry",
+        "stay plan",
+        "facilities",
+        "inclusions",
+        "exclusions",
+        "room upgrades",
+        "documents",
+        "FAQs",
+        "related packages",
+        "Product and Offer JSON-LD"
+      ]
+    }
+  ],
+  "design_system": {
+    "palette": {
+      "primary": "#34AF08",
+      "primary_deep": "#0F3D2E",
+      "gold": "#C9A227",
+      "cream": "#FAF7EF",
+      "white": "#FFFFFF",
+      "ink": "#141414",
+      "gray": "#727475",
+      "warning_background": "#FDF8E8"
+    },
+    "fonts": {
+      "display": "Cormorant Garamond",
+      "body": "DM Sans"
+    },
+    "layout": {
+      "content_width": "1200px",
+      "wide_width": "1400px",
+      "alert_height": "40px",
+      "header_height": "72px"
+    },
+    "spacing_px": [4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80],
+    "radii_px": {
+      "small": 6,
+      "medium": 12,
+      "large": 16,
+      "arch": 24
+    },
+    "breakpoints_px": {
+      "small": 480,
+      "medium": 768,
+      "large": 1024,
+      "extra_large": 1280
+    },
+    "shadows": {
+      "small": "0 2px 8px rgba(15, 61, 46, 0.06)",
+      "medium": "0 4px 24px rgba(15, 61, 46, 0.08)",
+      "large": "0 12px 48px rgba(15, 61, 46, 0.12)"
+    }
+  },
+  "conversion_scope": {
+    "publicly_included": [
+      "Hajj",
+      "Umrah"
+    ],
+    "publicly_excluded": [
+      "Iraq",
+      "Iran",
+      "Dubai",
+      "Turkey",
+      "Malaysia",
+      "Azerbaijan",
+      "domestic tourism",
+      "general international tourism",
+      "unrelated holiday packages"
+    ],
+    "note": "The static prototype contains broader destination examples. They are design references only and are intentionally excluded from this WordPress theme's public copy, starter navigation and required templates."
+  },
+  "asset_notes": [
+    "The archive contains no local raster-image or logo files.",
+    "The prototype uses CSS/SVG motifs and placeholder media surfaces.",
+    "Approved production logo and photography must be supplied separately or assigned through WordPress."
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#34AF08",
+          "name": "Primary Green"
+        },
+        {
+          "slug": "primary-deep",
+          "color": "#0F3D2E",
+          "name": "Deep Green"
+        },
+        {
+          "slug": "gold",
+          "color": "#C9A227",
+          "name": "Gold"
+        },
+        {
+          "slug": "cream",
+          "color": "#FAF7EF",
+          "name": "Cream"
+        },
+        {
+          "slug": "white",
+          "color": "#FFFFFF",
+          "name": "White"
+        },
+        {
+          "slug": "ink",
+          "color": "#141414",
+          "name": "Ink"
+        },
+        {
+          "slug": "gray",
+          "color": "#727475",
+          "name": "Gray"
+        },
+        {
+          "slug": "warning-bg",
+          "color": "#FDF8E8",
+          "name": "Warning Background"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1200px",
+      "wideSize": "1400px"
+    },
+    "shadow": {
+      "defaultPresets": false,
+      "presets": [
+        {
+          "slug": "small",
+          "name": "Small",
+          "shadow": "0 2px 8px rgba(15, 61, 46, 0.06)"
+        },
+        {
+          "slug": "medium",
+          "name": "Medium",
+          "shadow": "0 4px 24px rgba(15, 61, 46, 0.08)"
+        },
+        {
+          "slug": "large",
+          "name": "Large",
+          "shadow": "0 12px 48px rgba(15, 61, 46, 0.12)"
+        }
+      ]
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        { "slug": "1", "size": "4px", "name": "4" },
+        { "slug": "2", "size": "8px", "name": "8" },
+        { "slug": "3", "size": "12px", "name": "12" },
+        { "slug": "4", "size": "16px", "name": "16" },
+        { "slug": "5", "size": "20px", "name": "20" },
+        { "slug": "6", "size": "24px", "name": "24" },
+        { "slug": "8", "size": "32px", "name": "32" },
+        { "slug": "10", "size": "40px", "name": "40" },
+        { "slug": "12", "size": "48px", "name": "48" },
+        { "slug": "16", "size": "64px", "name": "64" },
+        { "slug": "20", "size": "80px", "name": "80" }
+      ],
+      "units": [ "px", "rem", "%", "vw", "vh" ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Cormorant Garamond\", Georgia, serif",
+          "slug": "display",
+          "name": "Display"
+        },
+        {
+          "fontFamily": "\"DM Sans\", system-ui, -apple-system, sans-serif",
+          "slug": "body",
+          "name": "Body"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "xs", "size": "12px", "name": "Extra Small" },
+        { "slug": "sm", "size": "14px", "name": "Small" },
+        { "slug": "base", "size": "16px", "name": "Base" },
+        { "slug": "lg", "size": "18px", "name": "Large" },
+        { "slug": "xl", "size": "20px", "name": "Extra Large" },
+        { "slug": "2-xl", "size": "24px", "name": "2X Large" },
+        { "slug": "3-xl", "size": "32px", "name": "3X Large" },
+        { "slug": "4-xl", "size": "40px", "name": "4X Large" },
+        { "slug": "5-xl", "size": "48px", "name": "5X Large" }
+      ]
+    },
+    "custom": {
+      "radius": {
+        "small": "6px",
+        "medium": "12px",
+        "large": "16px",
+        "arch": "24px"
+      },
+      "headerHeight": "72px",
+      "alertHeight": "40px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|cream",
+      "text": "var:preset|color|ink"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|body",
+      "fontSize": "var:preset|font-size|base",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var:preset|color|primary-deep"
+        },
+        "typography": {
+          "fontFamily": "var:preset|font-family|body",
+          "fontWeight": "600",
+          "lineHeight": "1.25"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var:preset|color|primary-deep"
+        }
+      }
+    }
+  }
+}
